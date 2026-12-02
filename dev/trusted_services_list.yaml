@@ -120,7 +120,7 @@ clients:
     requireProofKey: false
     jwkSetUrl: "https://keycloak.dome-marketplace-dev.org/realms/dome-issuer-dev/protocol/openid-connect/certs"
     tokenEndpointAuthenticationSigningAlgorithm: "ES256"
-  - clientId: "did:key:zDnaer6wstrAhZxM5ej7fvQbnf9aP3RdojhXEao431SMrN3Lb"
+  - clientId: "did:key:zDnaeYW2qACJ9Y7pHDZkxSEAeSNS5xVE6m9H4xRkJmKMKNgfX"
     url: "https://analytics.dome-marketplace-dev2.org"
     redirectUris: ["https://analytics.dome-marketplace-dev2.org/oauth-authorized/dome"]
     scopes: ["openid_learcredential"]
@@ -129,7 +129,7 @@ clients:
     postLogoutRedirectUris: []
     requireAuthorizationConsent: false
     requireProofKey: false
-    jwkSetUrl: "https://verifier.dome-marketplace-dev2.org/oidc/did/did:key:zDnaer6wstrAhZxM5ej7fvQbnf9aP3RdojhXEao431SMrN3Lb"  
+    jwkSetUrl: "https://verifier.dome-marketplace-dev2.org/oidc/did/did:key:zDnaeYW2qACJ9Y7pHDZkxSEAeSNS5xVE6m9H4xRkJmKMKNgfX"
     # ----------------------------------------------------------------------     ACCESS NODES ------------------------------------------------------------
     #DEV2
   - clientId: "did:key:zDnaeXJqrRKLndub9uQEaghYMYwRZ4eaVnXHywjtaVRL8vTBm"
