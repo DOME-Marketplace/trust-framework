@@ -130,16 +130,6 @@ clients:
     requireAuthorizationConsent: false
     requireProofKey: false
     jwkSetUrl: "https://verifier.dome-marketplace-dev2.org/oidc/did/did:key:zDnaeYW2qACJ9Y7pHDZkxSEAeSNS5xVE6m9H4xRkJmKMKNgfX"
-  - clientId: "did:key:zDnaer6wstrAhZxM5ej7fvQbnf9aP3RdojhXEao431SMrN3Lb"
-    url: "https://analytics.dome-marketplace-sbx.org"
-    redirectUris: ["https://analytics.dome-marketplace-sbx.org/oauth-authorized/dome"]
-    scopes: ["openid_learcredential"]
-    clientAuthenticationMethods: ["none"]
-    authorizationGrantTypes: ["authorization_code"]
-    postLogoutRedirectUris: []
-    requireAuthorizationConsent: false
-    requireProofKey: false
-    jwkSetUrl: "https://verifier.dome-marketplace-sbx.org/oidc/did/did:key:zDnaer6wstrAhZxM5ej7fvQbnf9aP3RdojhXEao431SMrN3Lb"
     # ----------------------------------------------------------------------     ACCESS NODES ------------------------------------------------------------
     #DEV2
   - clientId: "did:key:zDnaeXJqrRKLndub9uQEaghYMYwRZ4eaVnXHywjtaVRL8vTBm"
