@@ -164,3 +164,29 @@ clients:
   #   requireProofKey: false
   #   jwkSetUrl: "https://verifier.dome-marketplace-sbx.org/oidc/did/did:key:zDnaepNTqZthXqoxDkNRVYcaun1p8yZLQ5eej4T84fRvoV6FT"
   #   tokenEndpointAuthenticationSigningAlgorithm: "ES256"
+
+    #Ticketing system DEV
+  - clientId: "ticketing-service-dev"
+    url: "https://ticketing.dome-marketplace-dev.org"
+    redirectUris: [ "https://ticketing.dome-marketplace-dev.org/auth/openid_connect/callback" ]
+    scopes: [ "openid_learcredential" ]
+    clientAuthenticationMethods: [ "none" ]
+    authorizationGrantTypes: [ "authorization_code" ]
+    postLogoutRedirectUris: [ "https://ticketing.dome-marketplace-dev.org" ]
+    requireAuthorizationConsent: false
+    requireProofKey: true
+    jwkSetUrl:
+    tokenEndpointAuthenticationSigningAlgorithm: "ES256"
+
+    #Ticketing system DEV2
+  - clientId: "ticketing-service-dev2"
+    url: "https://ticketing.dome-marketplace-dev2.org"
+    redirectUris: [ "https://ticketing.dome-marketplace-dev2.org/auth/openid_connect/callback" ]
+    scopes: [ "openid_learcredential" ]
+    clientAuthenticationMethods: [ "none" ]
+    authorizationGrantTypes: [ "authorization_code" ]
+    postLogoutRedirectUris: [ "https://ticketing.dome-marketplace-dev2.org" ]
+    requireAuthorizationConsent: false
+    requireProofKey: true
+    jwkSetUrl:
+    tokenEndpointAuthenticationSigningAlgorithm: "ES256"
