@@ -89,3 +89,15 @@ clients:
     requireProofKey: false
     jwkSetUrl: "https://verifier.dome-marketplace.eu/oidc/did/did:key:zDnaey7RrnEsNuDCyUyChAeiBSoAgagxAb3UmCDYXwKnmdARZ"
     tokenEndpointAuthenticationSigningAlgorithm: "ES256"
+
+  # DOME Analytics (Superset)
+  - clientId: "did:key:zDnaehAaX3Sv1GUEzSrJRyKYF2zTUezezCFtACgNFeo67hHuZ"
+    url: "https://analytics.dome-marketplace-prd.org"
+    redirectUris: ["https://analytics.dome-marketplace-prd.org/oauth-authorized/dome"]
+    scopes: ["openid_learcredential"]
+    clientAuthenticationMethods: ["none"]
+    authorizationGrantTypes: ["authorization_code"]
+    postLogoutRedirectUris: []
+    requireAuthorizationConsent: false
+    requireProofKey: false
+    jwkSetUrl: "https://verifier.dome-marketplace.eu/oidc/did/did:key:zDnaehAaX3Sv1GUEzSrJRyKYF2zTUezezCFtACgNFeo67hHuZ"
